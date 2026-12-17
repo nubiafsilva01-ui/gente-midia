@@ -24,23 +24,23 @@ html,body{min-height:100%}
 body{font-family:Poppins,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--branco);
 background:radial-gradient(120% 80% at 50% 0%,var(--azul2) 0%,var(--azul) 60%);background-color:var(--azul);
 display:flex;justify-content:center;padding:40px 20px 28px}
-main{width:100%;max-width:440px;display:flex;flex-direction:column;align-items:center;min-height:calc(100vh - 68px)}
+main{width:100%;max-width:420px;margin:0 auto;display:flex;flex-direction:column;align-items:center;min-height:calc(100vh - 68px)}
 .logo{width:min(78%,300px);height:auto;margin-bottom:14px}
 .chamada{text-align:center;font-weight:500;font-size:1rem;line-height:1.5;color:rgba(255,255,255,.88);margin:6px 0 30px;max-width:330px}
 .botoes{list-style:none;width:100%;display:flex;flex-direction:column;gap:14px}
-.btn{display:flex;align-items:center;gap:14px;width:100%;padding:14px 18px;border-radius:16px;text-decoration:none;
+.btn{position:relative;display:flex;align-items:center;justify-content:center;width:100%;min-height:74px;padding:12px 64px;border-radius:16px;text-decoration:none;
 font-weight:600;font-size:1.05rem;color:var(--azul);background:var(--branco);border:2px solid transparent;
 box-shadow:0 6px 18px rgba(0,0,0,.22);transition:transform .15s ease,box-shadow .15s ease,border-color .15s ease}
 .btn:hover,.btn:focus-visible{transform:translateY(-2px);border-color:var(--dourado);box-shadow:0 10px 24px rgba(0,0,0,.3);outline:none}
 .btn:active{transform:translateY(0)}
-.ic{flex:0 0 46px;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;color:#fff}
+.ic{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;display:grid;place-items:center;color:#fff}
 .ic svg{width:24px;height:24px;fill:currentColor}
 .wa .ic{background:#25D366}
 .ig .ic{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285AEB 90%)}
 .fb .ic{background:#1877F2}
-.txt{display:flex;flex-direction:column;line-height:1.25;text-align:left}
+.txt{display:flex;flex-direction:column;align-items:center;line-height:1.25;text-align:center}
 .txt small{font-weight:500;font-size:.82rem;color:#5b6680}
-.seta{margin-left:auto;color:var(--dourado);font-size:1.4rem;line-height:1}
+.seta{position:absolute;right:18px;top:50%;transform:translateY(-50%);color:var(--dourado);font-size:1.4rem;line-height:1}
 .wa{background:var(--dourado);color:var(--azul)}
 .wa .txt small{color:rgba(27,42,73,.78)}
 .wa .seta{color:var(--azul)}
